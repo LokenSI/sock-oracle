@@ -1,0 +1,11 @@
+{
+  "defaultModel": "claude-haiku-5-5",
+  "allowedCommands": [
+    "npm test *",
+    "npm run *",
+    "npm install",
+    "git status",
+    "git diff *",
+    "git log *"
+  ]
+}
